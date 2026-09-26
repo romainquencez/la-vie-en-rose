@@ -1,6 +1,8 @@
+.idea
 .venv/
 __pycache__/
 pipeline/cache/
 frontend/node_modules/
 frontend/dist/
+frontend/public/news.json
 frontend/.wrangler/

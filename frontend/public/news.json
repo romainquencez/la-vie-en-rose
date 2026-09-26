@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-09-26T08:58:16.483705+00:00",
+ "generatedAt": "2026-09-26T11:19:11.295070+00:00",
  "model": "mistral-nemo",
  "categories": [
   "Science",
@@ -17,6 +17,42 @@
   "Naissances"
  ],
  "articles": [
+  {
+   "id": "da4c13525cf2eee4",
+   "title": "Ibrahim Najjar : \"Le Liban doit être fier d’avoir eu le courage d’abolir la peine de mort\"",
+   "summary": "Après vingt-deux ans sans exécution, le Liban a aboli la peine de mort. Ministre de la Justice et artisan de longue date de ce combat, Ibrahim Najjar raconte à France 24 le \"miracle\" d’un consensus longtemps jugé impossible, son refus de signer des exécutions et les défis qui suivent l’abolition.",
+   "link": "https://www.france24.com/fr/moyen-orient/20260926-ibrahim-najjar-le-liban-doit-%C3%AAtre-fier-d-avoir-eu-le-courage-d-abolir-la-peine-de-mort",
+   "source": "France 24",
+   "image": "https://s.france24.com/media/display/4127c1ae-b29f-11f1-a6d5-07ed91e97eb2/w:1024/p:16x9/3b766936-4b11-4cb4-be0b-f35d80045895.jpeg",
+   "published": "2026-09-26T11:06:20+00:00",
+   "score": 7,
+   "category": "Société",
+   "why": "Le Liban a aboli la peine de mort après 22 ans sans exécution, grâce à un consensus entre les différents partis politiques."
+  },
+  {
+   "id": "c504897a9f83098f",
+   "title": "La pétition pour rendre obligatoire le Nutri-Score sur les emballages dépasse la barre des 100 000 signatures",
+   "summary": "En ligne sur le site de l’Assemblée nationale, la pétition a dépassé ce vendredi 25 septembre 2026 la barre symbolique des 100 000 signatures. Les défenseurs de l’affichage obligatoire espèrent peser dans les débats à venir sur le budget de la Sécurité sociale.",
+   "link": "https://sante.ouest-france.fr/nutrition/la-petition-pour-rendre-obligatoire-le-nutri-score-sur-les-emballages-depasse-la-barre-des-100-000-signatures-1946f460-b98a-11f1-bf2b-20ac402d7e60?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+   "source": "Ouest-France",
+   "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjA5YmNkNmJlODU5ZTEwZWEyY2U4N2ZjYTEyNzExNjQxNDQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=af272856c4102a76f8193699b6e686f76a47b3672f88f8b8e560abc95a13f4eb",
+   "published": "2026-09-26T09:53:00+00:00",
+   "score": 7,
+   "category": "Société",
+   "why": "La pétition dépasse un seuil symbolique, montrant une prise de conscience collective pour améliorer l'alimentation."
+  },
+  {
+   "id": "b04c14cccce57e6d",
+   "title": "Football : les Bleus offrent une première victoire à Zidane",
+   "summary": "Très attendu pour son premier match comme sélectionneur de l’équipe de France, Zinédine Zidane a débuté par une victoire. Les Bleus se sont imposés 1-0 en Turquie grâce à un but de Kylian Mbappé, sorti peu après sur blessure au genou.",
+   "link": "https://www.france24.com/fr/vid%C3%A9o/20260926-football-les-bleus-offrent-une-premi%C3%A8re-victoire-%C3%A0-zidane",
+   "source": "France 24",
+   "image": "https://s.france24.com/media/display/2d201762-b98c-11f1-ab5e-91cf9f3cd539/w:1024/p:16x9/FR-20260926-110733-110922-CS.jpg",
+   "published": "2026-09-26T09:39:34+00:00",
+   "score": 7,
+   "category": "Sport",
+   "why": "Victoire des Bleus lors du premier match de Zidane comme sélectionneur."
+  },
   {
    "id": "7537be556b7cb0eb",
    "title": "Audiences TV. La première de Zidane à la tête de l’équipe de France fait mieux que la veillée du pape au Stade de France",
