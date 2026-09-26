@@ -1,0 +1,56 @@
+:root {
+  --rose-50: #fff5f8;
+  --rose-100: #ffe4ee;
+  --rose-200: #fecddf;
+  --rose-400: #f58bb5;
+  --rose-500: #ec5f9a;
+  --rose-600: #d63d7f;
+  --peach: #ffd6c2;
+  --lavender: #e9d9ff;
+  --sun: #fbbf24;
+  --ink: #4a2338;
+  --ink-soft: #85566f;
+  --card: rgba(255, 255, 255, 0.82);
+  --card-border: rgba(255, 255, 255, 0.9);
+  --shadow: 0 10px 30px -12px rgba(214, 61, 127, 0.35);
+  --bg: linear-gradient(160deg, #fff1f6 0%, #ffe3ec 35%, #ffe9dc 70%, #f3e8ff 100%);
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ink: #ffe4ee;
+    --ink-soft: #e0a9c3;
+    --card: rgba(58, 24, 45, 0.78);
+    --card-border: rgba(245, 139, 181, 0.18);
+    --rose-100: #5a2242;
+    --rose-50: #3a182d;
+    --shadow: 0 10px 30px -12px rgba(0, 0, 0, 0.6);
+    --bg: linear-gradient(160deg, #2a0f20 0%, #3b1330 45%, #2e1638 100%);
+    color-scheme: dark;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: 'Nunito', system-ui, -apple-system, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  background-attachment: fixed;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; }
+
+button { font: inherit; }
+
+:focus-visible {
+  outline: 3px solid var(--rose-400);
+  outline-offset: 2px;
+}
