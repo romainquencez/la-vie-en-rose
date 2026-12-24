@@ -2,6 +2,8 @@
 
 Uniquement les bonnes nouvelles de l'actualité française.
 
+<img width="1496" height="740" alt="Capture d’écran 2026-12-24 à 14 07 40" src="https://github.com/user-attachments/assets/50d2e382-4705-4a7d-9c2e-08e0e0bedc7d" />
+
 Le pipeline `pipeline/la_vie_en_rose.py` enchaîne ces étapes :
 1. Il récupère 16 flux RSS français (Le Monde, franceinfo, Ouest-France, Le Progrès et ses rubriques naissances et mariages, La Voix du Jura, Reporterre, Sciences et Avenir…).
 2. Il trie chaque article avec un **LLM local via Ollama** (`mistral-nemo` par défaut), sans aucune API payante.
